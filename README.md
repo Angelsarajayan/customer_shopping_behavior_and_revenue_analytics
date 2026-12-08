@@ -21,6 +21,7 @@ This project transforms raw retail transaction data into actionable business ins
 * **Align Inventory & Campaigns:** Prioritize stock and seasonal marketing around top-performing categories and high-spending age groups.
 
 ---
-
-## 🛠️ Tech Stack & Repository Structure
-* **Tools:** Python (`pandas`, `SQLAlchemy`), PostgreSQL, Power BI, Git
+## 🚀 How to Run
+1. **Python Preprocessing:** Open `notebooks/` in Jupyter Notebook or VS Code, install `pandas`, `sqlalchemy`, and `psycopg2-binary`, and run the notebook to clean the data and load `customer_behavior_analysis` db into PostgreSQL.
+2. **SQL Analysis:** Run the queries in `sql/` inside pgAdmin or psql to reproduce the business metrics.
+3. **Power BI Dashboard:** Open the `.pbix` file in `powerbi/` using Power BI Desktop and refresh the data source if needed.
